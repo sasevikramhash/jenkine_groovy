@@ -5,12 +5,12 @@ pipeline{
      steps{
       script{
        def buildApp(String appName){
-        echo "Building: ${appName}"
-        }
-        buildApp("MYWEBAPP")
-       }       
-      }
-    }
-  }
+         echo "Building: ${appName}"
+       }
+       buildApp("MYWEBAPP")
+      }       
+     }
+   }
+ }
 }
 
