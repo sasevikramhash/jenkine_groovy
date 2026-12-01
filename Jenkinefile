@@ -1,16 +1,19 @@
-
 pipeline {
     agent any
 
     stages {
-        stage('Build Information') {
+        stage('Build') {
             steps {
-                echo "Job Name: ${env.JOB_NAME}"
-                echo "Build Number: ${env.BUILD_NUMBER}"
-                echo "Workspace: ${env.WORKSPACE}"
-                echo "Build URL: ${env.BUILD_URL}"
+                script {
+                    def status = true
+
+                    if (status) {
+                        echo 'Build Successful'
+                    } else {
+                        echo 'Build Failed'
+                    }
+                }
             }
         }
     }
 }
-
