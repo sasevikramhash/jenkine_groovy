@@ -1,14 +1,17 @@
 pipeline{
-   agent any
-   stages{
-    stage('Build'){
+  agent any
+  stages{
+    stage('build'){
      steps{
       script{
-       for (int i=1;i>=5;i++){
-        echo "RunNing__Builds: ${i}"
-       }
+       def buildApp(String app
+Name){
+        echo "Building: ${appName}"
+        }
+        buildApp("MYWEBAPP")
+       }       
       }
     }
-   }
   }
 }
+
