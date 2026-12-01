@@ -1,18 +1,18 @@
 pipeline{
-   agent any
-    
-   parameters{
-    choice(
-     name: 'Environment',
-     choices: ['Dev','Production','Testing'],
-     description: 'select productions environment'
-    )
-   }
-   stages{
+  agent any
+   
+  parameters{
+   choice(
+    name: 'Environment',
+    choices:['Dev','Deploy','Productions'],
+    description: 'Select an Environment'
+   )     
+  }
+  stages{
     stage('Deploy'){
      steps{
-      echo 'Deploying_Steps ${params.Environment}'
+      echo "Deploying_Project: ${params.Environment}"
      }
     }
-   }
+  }
 }
