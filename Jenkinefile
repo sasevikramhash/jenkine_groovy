@@ -1,19 +1,15 @@
-
-pipeline {
-    agent any
-
-    stages {
-        stage('Build') {
-            steps {
-                script {
-                    def buildApp = { String appName ->
-                        echo "Building: ${appName}"
-                    }
-
-                    buildApp('MyWebApp')
-                }
-            }
-        }
+pipeline{
+  agent any
+  stages{
+   stage('Build'){
+    steps{
+     script{
+       def buildApp = {String appName->
+        echo "Building: ${appName}"
+       }
+        buildApp("New_App")
+      }
     }
+   }
+ }
 }
-
