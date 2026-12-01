@@ -1,21 +1,17 @@
+pipeline{
 
-pipeline {
     agent any
 
-    parameters {
-        string(
-            name: 'APP_NAME',
-            defaultValue: 'MyWebApp',
-            description: 'Enter Application Name'
-        )
+    parameters{
+      string(
+        name: 'App_Name',
+        defaultValue: 'My_Jenkine_App',
+        description: 'Enter_Application_ID'
+      )
     }
-
-    stages {
-        stage('Build') {
-            steps {
-                echo "Building Application: ${params.APP_NAME}"
-            }
-        }
+    stages{
+      stage('Build'){
+       echo "Building__Applications: ${params.App_Name}"
+      }
     }
-}
-
+}	
