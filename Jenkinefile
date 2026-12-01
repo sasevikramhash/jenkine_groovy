@@ -1,19 +1,21 @@
-pipeline{
 
-  agent any
-  
-  parameters{
-   string(
-    name: 'APP_NAME',
-    defaultValue: 'Jenkine_998',
-    description: 'Enter Value'
-   )
-  }
-  stages{
-   stage('Build'){
-    steps{
-     echo "Build: ${params.APP_NAME}"
+pipeline {
+    agent any
+
+    parameters {
+        choice(
+            name: 'ENVIRONMENT',
+            choices: ['Dev', 'Testing', 'Production'],
+            description: 'Select Deployment Environment'
+        )
     }
-   }
-  }
+
+    stages {
+        stage('Deploy') {
+            steps {
+                echo "Deploying to: ${params.ENVIRONMENT}"
+            }
+        }
+    }
 }
+
