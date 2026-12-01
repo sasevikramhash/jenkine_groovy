@@ -2,7 +2,7 @@ pipeline{
    agent any
     
    parameters{
-    string(
+    choice(
      name: 'Environment',
      choices: ['Dev','Production','Testing'],
      description: 'select productions environment'
