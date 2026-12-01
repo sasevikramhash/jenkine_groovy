@@ -4,8 +4,7 @@ pipeline{
     stage('build'){
      steps{
       script{
-       def buildApp(String app
-Name){
+       def buildApp(String appName){
         echo "Building: ${appName}"
         }
         buildApp("MYWEBAPP")
