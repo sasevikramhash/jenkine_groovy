@@ -1,15 +1,21 @@
-pipeline{
-  agent any
-  stages{
-   stage('Build'){
-     steps{
-      script{
-       def buildApp= {String appName->
-        echo "Build: ${appName}"
-       }
-       buildApp('Groovy_App')
-      }
-     }
+
+pipeline {
+    agent any
+
+    parameters {
+        string(
+            name: 'APP_NAME',
+            defaultValue: 'MyWebApp',
+            description: 'Enter Application Name'
+        )
     }
-   }
- }
+
+    stages {
+        stage('Build') {
+            steps {
+                echo "Building Application: ${params.APP_NAME}"
+            }
+        }
+    }
+}
+
