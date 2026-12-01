@@ -4,8 +4,8 @@ pipeline{
    parameters{
     string(
      name: 'APP_NAME',
-     defaultname: 'Jenkine_77',
-     description: 'Enter Values Of Name'
+     defaultname : 'Jenkine_77',
+     description : 'Enter Values Of Name'
     )
    }
    stages{
