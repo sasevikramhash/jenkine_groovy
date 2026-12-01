@@ -4,7 +4,7 @@
    parameters{
      string(
       name: 'App_Name',
-      defaultname: 'Jenkine_77',
+      defaultValue: 'Jenkine_77',
       description: 'Enter Name'
      )
    }
