@@ -1,18 +1,19 @@
-  pipeline{
-   agent any
+pipeline{
+
+  agent any
    
-   parameters{
-     string(
-      name: 'App_Name',
-      defaultValue: 'Jenkine_77',
-      description: 'Enter Name'
-     )
-   }
-   stages{
-     stage('Build'){
-      steps{
-        echo "Building_Name:${params.App_Name}"
-      }
-     }
-   }
+  parameters{
+   string(
+    name: 'App_Name',
+    defaultValue: 'Jenkine__99
+    description: 'Enter_Name_Properly'
+    )
   }
+  stages{
+    stage('Build'){
+      steps{
+       echo "Building_Applications: ${params.App_Name}"
+      }
+    }
+  }
+}
