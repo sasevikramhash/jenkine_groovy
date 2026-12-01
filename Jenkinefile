@@ -1,15 +1,15 @@
 pipeline{
-   agent any
-   stages{
-    stage('Build'){
+  agent any
+  stages{
+   stage('Build'){
      steps{
       script{
-        def buildApp = {String appName->
-          echo "building: ${appName}"
-        }
-         buildApp("Jenkine_app")
+       def buildApp= {String appName->
+        echo "Build: ${appName}"
+       }
+       buildApp('Groovy_App')
       }
+     }
     }
-  }
+   }
  }
-}
